@@ -1,0 +1,92 @@
+{
+  "title": "cue-group-lab 七盏灯分组记账夹具",
+  "coordinateOrder": "横为 x，竖为 y；GeoJSON coordinates 写作 [横, 竖]",
+  "nameOrder": ["a", "b", "c", "d", "e", "f", "g"],
+  "labelOrder": ["甲", "乙", "丙", "丁", "戊", "己", "庚"],
+  "lamps": [
+    { "name": "a", "label": "甲", "horizontal": 3.4, "vertical": 27.8 },
+    { "name": "b", "label": "乙", "horizontal": 7.1, "vertical": 28.2 },
+    { "name": "c", "label": "丙", "horizontal": 4.6, "vertical": 31.5 },
+    { "name": "d", "label": "丁", "horizontal": 12.8, "vertical": 26.4 },
+    { "name": "e", "label": "戊", "horizontal": 15.2, "vertical": 29.7 },
+    { "name": "f", "label": "己", "horizontal": 11.6, "vertical": 32.4 },
+    { "name": "g", "label": "庚", "horizontal": 8.9, "vertical": 24.1 }
+  ],
+  "scenarios": {
+    "omittedClusterCount": {
+      "callOptions": {},
+      "effectiveNumberOfClusters": 2,
+      "groupOrder": [0, 0, 0, 1, 1, 1, 1],
+      "centroidsByGroup": {
+        "0": [5.033333333333333, 29.166666666666668],
+        "1": [12.125, 28.15]
+      }
+    },
+    "twoClusters": {
+      "callOptions": { "numberOfClusters": 2 },
+      "effectiveNumberOfClusters": 2,
+      "groupOrder": [0, 0, 0, 1, 1, 1, 1],
+      "centroidsByGroup": {
+        "0": [5.033333333333333, 29.166666666666668],
+        "1": [12.125, 28.15]
+      }
+    },
+    "threeClusters": {
+      "callOptions": { "numberOfClusters": 3 },
+      "effectiveNumberOfClusters": 3,
+      "groupOrder": [0, 0, 2, 1, 1, 1, 1],
+      "centroidsByGroup": {
+        "0": [5.25, 28],
+        "1": [12.125, 28.15],
+        "2": [4.6, 31.5]
+      }
+    }
+  },
+  "ledger": {
+    "twoClusterGroupZero": {
+      "observedHorizontalString": "5.033333333333333",
+      "referenceHorizontal": 5.033333333333334,
+      "horizontalDifference": -8.881784197001252e-16,
+      "observedVerticalString": "29.166666666666668",
+      "referenceVertical": 29.166666666666666,
+      "verticalDifference": 3.552713678800501e-15
+    },
+    "twoClusterGroupOne": {
+      "horizontal": 12.125,
+      "vertical": 28.15,
+      "horizontalDifference": 0,
+      "verticalDifference": 0
+    },
+    "twoClusterPairCentroidDifferences": {
+      "jiaYiHorizontal": 0,
+      "jiaYiVertical": 0,
+      "dingGengHorizontal": 0,
+      "dingGengVertical": 0
+    },
+    "threeClusterBing": {
+      "group": 2,
+      "horizontal": 4.6,
+      "vertical": 31.5,
+      "horizontalDifference": 0,
+      "verticalDifference": 0
+    },
+    "threeClusterJiaYi": {
+      "group": 0,
+      "horizontal": 5.25,
+      "vertical": 28,
+      "horizontalDifference": 0,
+      "verticalDifference": 0
+    },
+    "threeClusterDingGroupComparedWithTwo": {
+      "horizontalDifference": 0,
+      "verticalDifference": 0
+    },
+    "originalFirstLamp": {
+      "name": "a",
+      "label": "甲",
+      "horizontal": 3.4,
+      "vertical": 27.8,
+      "clusterProperty": null
+    }
+  }
+}

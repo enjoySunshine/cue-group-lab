@@ -1,0 +1,1554 @@
+{
+  "title": "cue-group-lab 七盏灯分组记账夹具",
+  "generatedBy": "scripts/check-cue-group-sheet.mjs",
+  "node": "v22.23.4",
+  "module": "index.js -> clustersKmeans (@turf/clusters-kmeans + skmeans)",
+  "passes": 207,
+  "failures": 0,
+  "checks": [
+    {
+      "name": "omittedClusterCount: 名称顺序仍为 a..g",
+      "expected": "[\"a\", \"b\", \"c\", \"d\", \"e\", \"f\", \"g\"]",
+      "actual": "[\"a\", \"b\", \"c\", \"d\", \"e\", \"f\", \"g\"]",
+      "pass": true
+    },
+    {
+      "name": "omittedClusterCount: 中文灯名顺序仍为甲..庚",
+      "expected": "[\"甲\", \"乙\", \"丙\", \"丁\", \"戊\", \"己\", \"庚\"]",
+      "actual": "[\"甲\", \"乙\", \"丙\", \"丁\", \"戊\", \"己\", \"庚\"]",
+      "pass": true
+    },
+    {
+      "name": "omittedClusterCount: 组号序列",
+      "expected": "[0, 0, 0, 1, 1, 1, 1]",
+      "actual": "[0, 0, 0, 1, 1, 1, 1]",
+      "pass": true
+    },
+    {
+      "name": "omittedClusterCount: 甲/a 的中心属于第 0 组",
+      "expected": "[5.033333333333333, 29.166666666666668]",
+      "actual": "[5.033333333333333, 29.166666666666668]",
+      "pass": true
+    },
+    {
+      "name": "omittedClusterCount: 甲/a 坐标未被调用改变",
+      "expected": "[3.4, 27.8]",
+      "actual": "[3.4, 27.8]",
+      "pass": true
+    },
+    {
+      "name": "omittedClusterCount: 乙/b 的中心属于第 0 组",
+      "expected": "[5.033333333333333, 29.166666666666668]",
+      "actual": "[5.033333333333333, 29.166666666666668]",
+      "pass": true
+    },
+    {
+      "name": "omittedClusterCount: 乙/b 坐标未被调用改变",
+      "expected": "[7.1, 28.2]",
+      "actual": "[7.1, 28.2]",
+      "pass": true
+    },
+    {
+      "name": "omittedClusterCount: 丙/c 的中心属于第 0 组",
+      "expected": "[5.033333333333333, 29.166666666666668]",
+      "actual": "[5.033333333333333, 29.166666666666668]",
+      "pass": true
+    },
+    {
+      "name": "omittedClusterCount: 丙/c 坐标未被调用改变",
+      "expected": "[4.6, 31.5]",
+      "actual": "[4.6, 31.5]",
+      "pass": true
+    },
+    {
+      "name": "omittedClusterCount: 丁/d 的中心属于第 1 组",
+      "expected": "[12.125, 28.15]",
+      "actual": "[12.125, 28.15]",
+      "pass": true
+    },
+    {
+      "name": "omittedClusterCount: 丁/d 坐标未被调用改变",
+      "expected": "[12.8, 26.4]",
+      "actual": "[12.8, 26.4]",
+      "pass": true
+    },
+    {
+      "name": "omittedClusterCount: 戊/e 的中心属于第 1 组",
+      "expected": "[12.125, 28.15]",
+      "actual": "[12.125, 28.15]",
+      "pass": true
+    },
+    {
+      "name": "omittedClusterCount: 戊/e 坐标未被调用改变",
+      "expected": "[15.2, 29.7]",
+      "actual": "[15.2, 29.7]",
+      "pass": true
+    },
+    {
+      "name": "omittedClusterCount: 己/f 的中心属于第 1 组",
+      "expected": "[12.125, 28.15]",
+      "actual": "[12.125, 28.15]",
+      "pass": true
+    },
+    {
+      "name": "omittedClusterCount: 己/f 坐标未被调用改变",
+      "expected": "[11.6, 32.4]",
+      "actual": "[11.6, 32.4]",
+      "pass": true
+    },
+    {
+      "name": "omittedClusterCount: 庚/g 的中心属于第 1 组",
+      "expected": "[12.125, 28.15]",
+      "actual": "[12.125, 28.15]",
+      "pass": true
+    },
+    {
+      "name": "omittedClusterCount: 庚/g 坐标未被调用改变",
+      "expected": "[8.9, 24.1]",
+      "actual": "[8.9, 24.1]",
+      "pass": true
+    },
+    {
+      "name": "omittedClusterCount: 原件 properties 没有 cluster/centroid",
+      "expected": "false",
+      "actual": "false",
+      "pass": true
+    },
+    {
+      "name": "twoClusters: 名称顺序仍为 a..g",
+      "expected": "[\"a\", \"b\", \"c\", \"d\", \"e\", \"f\", \"g\"]",
+      "actual": "[\"a\", \"b\", \"c\", \"d\", \"e\", \"f\", \"g\"]",
+      "pass": true
+    },
+    {
+      "name": "twoClusters: 中文灯名顺序仍为甲..庚",
+      "expected": "[\"甲\", \"乙\", \"丙\", \"丁\", \"戊\", \"己\", \"庚\"]",
+      "actual": "[\"甲\", \"乙\", \"丙\", \"丁\", \"戊\", \"己\", \"庚\"]",
+      "pass": true
+    },
+    {
+      "name": "twoClusters: 组号序列",
+      "expected": "[0, 0, 0, 1, 1, 1, 1]",
+      "actual": "[0, 0, 0, 1, 1, 1, 1]",
+      "pass": true
+    },
+    {
+      "name": "twoClusters: 甲/a 的中心属于第 0 组",
+      "expected": "[5.033333333333333, 29.166666666666668]",
+      "actual": "[5.033333333333333, 29.166666666666668]",
+      "pass": true
+    },
+    {
+      "name": "twoClusters: 甲/a 坐标未被调用改变",
+      "expected": "[3.4, 27.8]",
+      "actual": "[3.4, 27.8]",
+      "pass": true
+    },
+    {
+      "name": "twoClusters: 乙/b 的中心属于第 0 组",
+      "expected": "[5.033333333333333, 29.166666666666668]",
+      "actual": "[5.033333333333333, 29.166666666666668]",
+      "pass": true
+    },
+    {
+      "name": "twoClusters: 乙/b 坐标未被调用改变",
+      "expected": "[7.1, 28.2]",
+      "actual": "[7.1, 28.2]",
+      "pass": true
+    },
+    {
+      "name": "twoClusters: 丙/c 的中心属于第 0 组",
+      "expected": "[5.033333333333333, 29.166666666666668]",
+      "actual": "[5.033333333333333, 29.166666666666668]",
+      "pass": true
+    },
+    {
+      "name": "twoClusters: 丙/c 坐标未被调用改变",
+      "expected": "[4.6, 31.5]",
+      "actual": "[4.6, 31.5]",
+      "pass": true
+    },
+    {
+      "name": "twoClusters: 丁/d 的中心属于第 1 组",
+      "expected": "[12.125, 28.15]",
+      "actual": "[12.125, 28.15]",
+      "pass": true
+    },
+    {
+      "name": "twoClusters: 丁/d 坐标未被调用改变",
+      "expected": "[12.8, 26.4]",
+      "actual": "[12.8, 26.4]",
+      "pass": true
+    },
+    {
+      "name": "twoClusters: 戊/e 的中心属于第 1 组",
+      "expected": "[12.125, 28.15]",
+      "actual": "[12.125, 28.15]",
+      "pass": true
+    },
+    {
+      "name": "twoClusters: 戊/e 坐标未被调用改变",
+      "expected": "[15.2, 29.7]",
+      "actual": "[15.2, 29.7]",
+      "pass": true
+    },
+    {
+      "name": "twoClusters: 己/f 的中心属于第 1 组",
+      "expected": "[12.125, 28.15]",
+      "actual": "[12.125, 28.15]",
+      "pass": true
+    },
+    {
+      "name": "twoClusters: 己/f 坐标未被调用改变",
+      "expected": "[11.6, 32.4]",
+      "actual": "[11.6, 32.4]",
+      "pass": true
+    },
+    {
+      "name": "twoClusters: 庚/g 的中心属于第 1 组",
+      "expected": "[12.125, 28.15]",
+      "actual": "[12.125, 28.15]",
+      "pass": true
+    },
+    {
+      "name": "twoClusters: 庚/g 坐标未被调用改变",
+      "expected": "[8.9, 24.1]",
+      "actual": "[8.9, 24.1]",
+      "pass": true
+    },
+    {
+      "name": "twoClusters: 原件 properties 没有 cluster/centroid",
+      "expected": "false",
+      "actual": "false",
+      "pass": true
+    },
+    {
+      "name": "threeClusters: 名称顺序仍为 a..g",
+      "expected": "[\"a\", \"b\", \"c\", \"d\", \"e\", \"f\", \"g\"]",
+      "actual": "[\"a\", \"b\", \"c\", \"d\", \"e\", \"f\", \"g\"]",
+      "pass": true
+    },
+    {
+      "name": "threeClusters: 中文灯名顺序仍为甲..庚",
+      "expected": "[\"甲\", \"乙\", \"丙\", \"丁\", \"戊\", \"己\", \"庚\"]",
+      "actual": "[\"甲\", \"乙\", \"丙\", \"丁\", \"戊\", \"己\", \"庚\"]",
+      "pass": true
+    },
+    {
+      "name": "threeClusters: 组号序列",
+      "expected": "[0, 0, 2, 1, 1, 1, 1]",
+      "actual": "[0, 0, 2, 1, 1, 1, 1]",
+      "pass": true
+    },
+    {
+      "name": "threeClusters: 甲/a 的中心属于第 0 组",
+      "expected": "[5.25, 28]",
+      "actual": "[5.25, 28]",
+      "pass": true
+    },
+    {
+      "name": "threeClusters: 甲/a 坐标未被调用改变",
+      "expected": "[3.4, 27.8]",
+      "actual": "[3.4, 27.8]",
+      "pass": true
+    },
+    {
+      "name": "threeClusters: 乙/b 的中心属于第 0 组",
+      "expected": "[5.25, 28]",
+      "actual": "[5.25, 28]",
+      "pass": true
+    },
+    {
+      "name": "threeClusters: 乙/b 坐标未被调用改变",
+      "expected": "[7.1, 28.2]",
+      "actual": "[7.1, 28.2]",
+      "pass": true
+    },
+    {
+      "name": "threeClusters: 丙/c 的中心属于第 2 组",
+      "expected": "[4.6, 31.5]",
+      "actual": "[4.6, 31.5]",
+      "pass": true
+    },
+    {
+      "name": "threeClusters: 丙/c 坐标未被调用改变",
+      "expected": "[4.6, 31.5]",
+      "actual": "[4.6, 31.5]",
+      "pass": true
+    },
+    {
+      "name": "threeClusters: 丁/d 的中心属于第 1 组",
+      "expected": "[12.125, 28.15]",
+      "actual": "[12.125, 28.15]",
+      "pass": true
+    },
+    {
+      "name": "threeClusters: 丁/d 坐标未被调用改变",
+      "expected": "[12.8, 26.4]",
+      "actual": "[12.8, 26.4]",
+      "pass": true
+    },
+    {
+      "name": "threeClusters: 戊/e 的中心属于第 1 组",
+      "expected": "[12.125, 28.15]",
+      "actual": "[12.125, 28.15]",
+      "pass": true
+    },
+    {
+      "name": "threeClusters: 戊/e 坐标未被调用改变",
+      "expected": "[15.2, 29.7]",
+      "actual": "[15.2, 29.7]",
+      "pass": true
+    },
+    {
+      "name": "threeClusters: 己/f 的中心属于第 1 组",
+      "expected": "[12.125, 28.15]",
+      "actual": "[12.125, 28.15]",
+      "pass": true
+    },
+    {
+      "name": "threeClusters: 己/f 坐标未被调用改变",
+      "expected": "[11.6, 32.4]",
+      "actual": "[11.6, 32.4]",
+      "pass": true
+    },
+    {
+      "name": "threeClusters: 庚/g 的中心属于第 1 组",
+      "expected": "[12.125, 28.15]",
+      "actual": "[12.125, 28.15]",
+      "pass": true
+    },
+    {
+      "name": "threeClusters: 庚/g 坐标未被调用改变",
+      "expected": "[8.9, 24.1]",
+      "actual": "[8.9, 24.1]",
+      "pass": true
+    },
+    {
+      "name": "threeClusters: 原件 properties 没有 cluster/centroid",
+      "expected": "false",
+      "actual": "false",
+      "pass": true
+    },
+    {
+      "name": "省略组数与显式 2 组的组号和中心完全相同",
+      "expected": "[[0, [5.033333333333333, 29.166666666666668]], [0, [5.033333333333333, 29.166666666666668]], [0, [5.033333333333333, 29.166666666666668]], [1, [12.125, 28.15]], [1, [12.125, 28.15]], [1, [12.125, 28.15]], [1, [12.125, 28.15]]]",
+      "actual": "[[0, [5.033333333333333, 29.166666666666668]], [0, [5.033333333333333, 29.166666666666668]], [0, [5.033333333333333, 29.166666666666668]], [1, [12.125, 28.15]], [1, [12.125, 28.15]], [1, [12.125, 28.15]], [1, [12.125, 28.15]]]",
+      "pass": true
+    },
+    {
+      "name": "2 组第 0 组中心横的最短字符串",
+      "expected": "\"5.033333333333333\"",
+      "actual": "\"5.033333333333333\"",
+      "pass": true
+    },
+    {
+      "name": "2 组第 0 组中心竖的最短字符串",
+      "expected": "\"29.166666666666668\"",
+      "actual": "\"29.166666666666668\"",
+      "pass": true
+    },
+    {
+      "name": "2 组第 0 组横减题面参考横",
+      "expected": "-8.881784197001252e-16",
+      "actual": "-8.881784197001252e-16",
+      "pass": true
+    },
+    {
+      "name": "2 组第 0 组竖减题面参考竖",
+      "expected": "3.552713678800501e-15",
+      "actual": "3.552713678800501e-15",
+      "pass": true
+    },
+    {
+      "name": "2 组第 1 组横",
+      "expected": "12.125",
+      "actual": "12.125",
+      "pass": true
+    },
+    {
+      "name": "2 组第 1 组竖",
+      "expected": "28.15",
+      "actual": "28.15",
+      "pass": true
+    },
+    {
+      "name": "2 组第 1 组横差",
+      "expected": "0",
+      "actual": "0",
+      "pass": true
+    },
+    {
+      "name": "2 组第 1 组竖差",
+      "expected": "0",
+      "actual": "0",
+      "pass": true
+    },
+    {
+      "name": "2 组甲、乙中心横差",
+      "expected": "0",
+      "actual": "0",
+      "pass": true
+    },
+    {
+      "name": "2 组甲、乙中心竖差",
+      "expected": "0",
+      "actual": "0",
+      "pass": true
+    },
+    {
+      "name": "2 组丁、庚中心横差",
+      "expected": "0",
+      "actual": "0",
+      "pass": true
+    },
+    {
+      "name": "2 组丁、庚中心竖差",
+      "expected": "0",
+      "actual": "0",
+      "pass": true
+    },
+    {
+      "name": "原件第一盏仍是甲灯坐标 [3.4, 27.8]",
+      "expected": "[3.4, 27.8]",
+      "actual": "[3.4, 27.8]",
+      "pass": true
+    },
+    {
+      "name": "原件第一盏没有组号",
+      "expected": "false",
+      "actual": "false",
+      "pass": true
+    },
+    {
+      "name": "原件第一盏没有中心",
+      "expected": "false",
+      "actual": "false",
+      "pass": true
+    },
+    {
+      "name": "调用后副本甲灯组号为 0",
+      "expected": "0",
+      "actual": "0",
+      "pass": true
+    },
+    {
+      "name": "3 组丙的组号",
+      "expected": "2",
+      "actual": "2",
+      "pass": true
+    },
+    {
+      "name": "3 组丙的中心回到自身坐标",
+      "expected": "[4.6, 31.5]",
+      "actual": "[4.6, 31.5]",
+      "pass": true
+    },
+    {
+      "name": "3 组丙中心横减 4.6",
+      "expected": "0",
+      "actual": "0",
+      "pass": true
+    },
+    {
+      "name": "3 组丙中心竖减 31.5",
+      "expected": "0",
+      "actual": "0",
+      "pass": true
+    },
+    {
+      "name": "3 组甲、乙共用第 0 组中心",
+      "expected": "[[5.25, 28], [5.25, 28]]",
+      "actual": "[[5.25, 28], [5.25, 28]]",
+      "pass": true
+    },
+    {
+      "name": "3 组甲乙中心横减 5.25",
+      "expected": "0",
+      "actual": "0",
+      "pass": true
+    },
+    {
+      "name": "3 组甲乙中心竖减 28",
+      "expected": "0",
+      "actual": "0",
+      "pass": true
+    },
+    {
+      "name": "3 组丁组中心横与 2 组差",
+      "expected": "0",
+      "actual": "0",
+      "pass": true
+    },
+    {
+      "name": "3 组丁组中心竖与 2 组差",
+      "expected": "0",
+      "actual": "0",
+      "pass": true
+    },
+    {
+      "name": "3 组丁组中心仍是 [12.125, 28.15]",
+      "expected": "[12.125, 28.15]",
+      "actual": "[12.125, 28.15]",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 3.4",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 3.4",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 3.4",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 27.8",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 27.8",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 27.8",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 7.1",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 7.1",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 7.1",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 28.2",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 28.2",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 28.2",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 4.6",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 4.6",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 4.6",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 31.5",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 31.5",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 31.5",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 12.8",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 12.8",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 12.8",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 26.4",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 26.4",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 26.4",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 15.2",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 15.2",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 15.2",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 29.7",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 29.7",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 29.7",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 11.6",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 11.6",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 11.6",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 32.4",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 32.4",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 32.4",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 8.9",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 8.9",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 8.9",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 24.1",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 24.1",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 24.1",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 5.033333333333333",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 5.033333333333333",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 5.033333333333333",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 5.033333333333334",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 5.033333333333334",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 5.033333333333334",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 -8.881784197001252e-16",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 -8.881784197001252e-16",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 -8.881784197001252e-16",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 29.166666666666668",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 29.166666666666668",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 29.166666666666668",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 29.166666666666666",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 29.166666666666666",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 29.166666666666666",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 3.552713678800501e-15",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 3.552713678800501e-15",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 3.552713678800501e-15",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 12.125",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 12.125",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 12.125",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 28.15",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 28.15",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 28.15",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 5.25",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 5.25",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 5.25",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 28",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 28",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 28",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 0、0、0、1、1、1、1",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 0、0、0、1、1、1、1",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 0、0、0、1、1、1、1",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 0、0、2、1、1、1、1",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 0、0、2、1、1、1、1",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 0、0、2、1、1、1、1",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 甲",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 甲",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 甲",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 乙",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 乙",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 乙",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 丙",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 丙",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 丙",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 丁",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 丁",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 丁",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 戊",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 戊",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 戊",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 己",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 己",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 己",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 庚",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 庚",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 庚",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 a",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 a",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 a",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 b",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 b",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 b",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 c",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 c",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 c",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 d",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 d",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 d",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 e",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 e",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 e",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 f",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 f",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 f",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单包含精确字符串 g",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "answer.md 包含精确字符串 g",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 包含精确字符串 g",
+      "expected": "true",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "name": "2 组章节在前",
+      "expected": "{\"left\":578,\"right\":1472}",
+      "actual": "\"left >= 0 and left < right\"",
+      "pass": true
+    },
+    {
+      "name": "原件无组号在 2 组之后",
+      "expected": "{\"left\":1472,\"right\":1795}",
+      "actual": "\"left >= 0 and left < right\"",
+      "pass": true
+    },
+    {
+      "name": "3 组先记丙",
+      "expected": "{\"left\":1875,\"right\":2015}",
+      "actual": "\"left >= 0 and left < right\"",
+      "pass": true
+    },
+    {
+      "name": "再记甲乙中心",
+      "expected": "{\"left\":2015,\"right\":2119}",
+      "actual": "\"left >= 0 and left < right\"",
+      "pass": true
+    },
+    {
+      "name": "answer.md 与 cue-group-sheet.md 内容一致",
+      "expected": "\"# 七盏灯分组记录 · cue-group-lab\\n\\n> 坐标口径：横为 `x`，竖为 `y`；GeoJSON `Point` 的 `coordinates` 写作 `[横, 竖]`。\\n> 本记录由仓库 `index.js` 的 `clustersKmeans` 实算锁定：未改算法，初始质心取输入前 `k` 盏灯，`skmeans` 返回的组号与质心原样记账。所有数值保留 JavaScript 双精度最短十进制表示，不做舍入。\\n\\n## 输入底稿\\n\\n七盏灯按甲到庚的顺序排列；`properties.name` 依次是 `a、b、c、d、e、f、g`。\\n\\n| 顺序 | 中文灯名 | name | 横 | 竖 |\\n| ---: | --- | --- | ---: | ---: |\\n| 0 | 甲 | `a` | `3.4` | `27.8` |\\n| 1 | 乙 | `b` | `7.1` | `28.2` |\\n| 2 | 丙 | `c` | `4.6` | `31.5` |\\n| 3 | 丁 | `d` | `12.8` | `26.4` |\\n| 4 | 戊 | `e` | `15.2` | `29.7` |\\n| 5 | 己 | `f` | `11.6` | `32.4` |\\n| 6 | 庚 | `g` | `8.9` | `24.1` |\\n\\n## 一、先记 2 组：组号序列与两个中心\\n\\n不写 `numberOfClusters` 时，默认组数为 `Math.round(Math.sqrt(7 / 2)) = 2`，与显式写成 `numberOfClusters: 2` 的结果相同。\\n\\n按甲、乙、丙、丁、戊、己、庚（即 `a、b、c、d、e、f、g`）的顺序，2 组组号分别落到：\\n\\n```text\\n0、0、0、1、1、1、1\\n```\\n\\n| 组号 | 灯 | name | 中心（横, 竖） |\\n| ---: | --- | --- | --- |\\n| 第 0 组 | 甲、乙、丙 | `a、b、c` | `(5.033333333333333, 29.166666666666668)` |\\n| 第 1 组 | 丁、戊、己、庚 | `d、e、f、g` | `(12.125, 28.15)` |\\n\\n第 0 组的浮点记账：\\n\\n- 实算中心横是 `5.033333333333333`；用题面的 `5.033333333333334` 作减数：\\n  `5.033333333333333 - 5.033333333333334 = -8.881784197001252e-16`。\\n- 实算中心竖是 `29.166666666666668`；用题面的 `29.166666666666666` 作减数：\\n  `29.166666666666668 - 29.166666666666666 = 3.552713678800501e-15`。\\n- 甲灯与乙灯读到的第 0 组中心完全相同：中心横差 `0`，中心竖差 `0`；丙灯读到的也是这一对横竖中心。\\n\\n第 1 组的记账：\\n\\n- 中心横 `12.125` 减 `12.125` 得 `0`；中心竖 `28.15` 减 `28.15` 得 `0`。\\n- 庚灯与丁灯读到的第 1 组中心完全相同：中心横差 `0`，中心竖差 `0`；戊、己也留在同一组。\\n\\n写成 2 组时，甲的组号仍是 `0`，甲的中心横仍是 `5.033333333333333`；省略组数时同一笔结果不变。\\n\\n## 二、原件没有组号这一笔\\n\\n默认 `mutate` 不是 `true`，`clustersKmeans` 会先克隆输入集合，再把 `cluster` 和 `centroid` 写到副本上。\\n\\n因此原件第一盏仍是甲灯：\\n\\n```text\\n甲 / a：横 3.4、竖 27.8\\n```\\n\\n原件这盏灯的 `properties` 上读不到 `cluster`，也没有 `centroid`；坐标仍是 `[3.4, 27.8]`。调用之后返回副本里的甲灯才被记为第 `0` 组，并带上第 0 组中心 `[5.033333333333333, 29.166666666666668]`。七个名字 `a、b、c、d、e、f、g` 全部保留，顺序不变。\\n\\n## 三、再记 3 组：丙的组号、甲乙的中心、丁组的中心差\\n\\n3 组时，按甲到庚的顺序，组号分别落到：\\n\\n```text\\n0、0、2、1、1、1、1\\n```\\n\\n### 1. 丙单独成第 2 组\\n\\n丙（`c`）在 3 组时离开原来的第 0 组，组号记成 `2`。它单独成组后的中心回到自身坐标：\\n\\n```text\\n丙 / c：组号 2，中心（横 4.6, 竖 31.5）\\n4.6 - 4.6 = 0\\n31.5 - 31.5 = 0\\n```\\n\\n### 2. 甲和乙留在第 0 组\\n\\n甲（`a`）和乙（`b`）同在第 0 组，中心为：\\n\\n```text\\n甲乙中心：横 5.25、竖 28\\n5.25 - 5.25 = 0\\n28 - 28 = 0\\n```\\n\\n### 3. 丁戊己庚第 1 组与 2 组时的中心差\\n\\n丁（`d`）、戊（`e`）、己（`f`）、庚（`g`）在 3 组时仍是第 1 组，中心仍是：\\n\\n```text\\n(横 12.125, 竖 28.15)\\n```\\n\\n与 2 组时的第 1 组中心逐项相减：\\n\\n```text\\n12.125 - 12.125 = 0\\n28.15 - 28.15 = 0\\n```\\n\\n丁的中心在两种组数下都是横 `12.125`、竖 `28.15`；戊、己、庚的组号在 2 组和 3 组时也都仍是 `1`。\\n\\n## 四、最终锁定的账目\\n\\n| 场景 | 组号序列（甲→庚 / `a`→`g`） | 关键中心 |\\n| --- | --- | --- |\\n| 省略组数 | `0、0、0、1、1、1、1` | 第 0 组 `(5.033333333333333, 29.166666666666668)`；第 1 组 `(12.125, 28.15)` |\\n| 显式 2 组 | `0、0、0、1、1、1、1` | 同省略组数；第 0 组与参考 token 的差值为 `-8.881784197001252e-16`、`3.552713678800501e-15` |\\n| 显式 3 组 | `0、0、2、1、1、1、1` | 第 0 组甲乙 `(5.25, 28)`；第 2 组丙 `(4.6, 31.5)`；第 1 组丁戊己庚 `(12.125, 28.15)` |\\n\\n复算命令：\\n\\n```sh\\nnpm install\\nnpm test\\nnpm run test:cue-group\\nnpm run cue-group-check\\nnpm run verify\\n```\\n\\n- `test/cue-group.test.js`：用 Node 内置 test runner 锁定三种调用的组号、全精度中心、浮点差值、名字顺序和原件不被改写。\\n- `scripts/check-cue-group-sheet.mjs`：重新调用 `index.js`，逐项核对 `test/fixtures/cue-group.json` 与本页/`answer.md` 的精确字符串，并写出 `cue-group-report.json`、`answer.json`。\\n\"",
+      "actual": "\"# 七盏灯分组记录 · cue-group-lab\\n\\n> 坐标口径：横为 `x`，竖为 `y`；GeoJSON `Point` 的 `coordinates` 写作 `[横, 竖]`。\\n> 本记录由仓库 `index.js` 的 `clustersKmeans` 实算锁定：未改算法，初始质心取输入前 `k` 盏灯，`skmeans` 返回的组号与质心原样记账。所有数值保留 JavaScript 双精度最短十进制表示，不做舍入。\\n\\n## 输入底稿\\n\\n七盏灯按甲到庚的顺序排列；`properties.name` 依次是 `a、b、c、d、e、f、g`。\\n\\n| 顺序 | 中文灯名 | name | 横 | 竖 |\\n| ---: | --- | --- | ---: | ---: |\\n| 0 | 甲 | `a` | `3.4` | `27.8` |\\n| 1 | 乙 | `b` | `7.1` | `28.2` |\\n| 2 | 丙 | `c` | `4.6` | `31.5` |\\n| 3 | 丁 | `d` | `12.8` | `26.4` |\\n| 4 | 戊 | `e` | `15.2` | `29.7` |\\n| 5 | 己 | `f` | `11.6` | `32.4` |\\n| 6 | 庚 | `g` | `8.9` | `24.1` |\\n\\n## 一、先记 2 组：组号序列与两个中心\\n\\n不写 `numberOfClusters` 时，默认组数为 `Math.round(Math.sqrt(7 / 2)) = 2`，与显式写成 `numberOfClusters: 2` 的结果相同。\\n\\n按甲、乙、丙、丁、戊、己、庚（即 `a、b、c、d、e、f、g`）的顺序，2 组组号分别落到：\\n\\n```text\\n0、0、0、1、1、1、1\\n```\\n\\n| 组号 | 灯 | name | 中心（横, 竖） |\\n| ---: | --- | --- | --- |\\n| 第 0 组 | 甲、乙、丙 | `a、b、c` | `(5.033333333333333, 29.166666666666668)` |\\n| 第 1 组 | 丁、戊、己、庚 | `d、e、f、g` | `(12.125, 28.15)` |\\n\\n第 0 组的浮点记账：\\n\\n- 实算中心横是 `5.033333333333333`；用题面的 `5.033333333333334` 作减数：\\n  `5.033333333333333 - 5.033333333333334 = -8.881784197001252e-16`。\\n- 实算中心竖是 `29.166666666666668`；用题面的 `29.166666666666666` 作减数：\\n  `29.166666666666668 - 29.166666666666666 = 3.552713678800501e-15`。\\n- 甲灯与乙灯读到的第 0 组中心完全相同：中心横差 `0`，中心竖差 `0`；丙灯读到的也是这一对横竖中心。\\n\\n第 1 组的记账：\\n\\n- 中心横 `12.125` 减 `12.125` 得 `0`；中心竖 `28.15` 减 `28.15` 得 `0`。\\n- 庚灯与丁灯读到的第 1 组中心完全相同：中心横差 `0`，中心竖差 `0`；戊、己也留在同一组。\\n\\n写成 2 组时，甲的组号仍是 `0`，甲的中心横仍是 `5.033333333333333`；省略组数时同一笔结果不变。\\n\\n## 二、原件没有组号这一笔\\n\\n默认 `mutate` 不是 `true`，`clustersKmeans` 会先克隆输入集合，再把 `cluster` 和 `centroid` 写到副本上。\\n\\n因此原件第一盏仍是甲灯：\\n\\n```text\\n甲 / a：横 3.4、竖 27.8\\n```\\n\\n原件这盏灯的 `properties` 上读不到 `cluster`，也没有 `centroid`；坐标仍是 `[3.4, 27.8]`。调用之后返回副本里的甲灯才被记为第 `0` 组，并带上第 0 组中心 `[5.033333333333333, 29.166666666666668]`。七个名字 `a、b、c、d、e、f、g` 全部保留，顺序不变。\\n\\n## 三、再记 3 组：丙的组号、甲乙的中心、丁组的中心差\\n\\n3 组时，按甲到庚的顺序，组号分别落到：\\n\\n```text\\n0、0、2、1、1、1、1\\n```\\n\\n### 1. 丙单独成第 2 组\\n\\n丙（`c`）在 3 组时离开原来的第 0 组，组号记成 `2`。它单独成组后的中心回到自身坐标：\\n\\n```text\\n丙 / c：组号 2，中心（横 4.6, 竖 31.5）\\n4.6 - 4.6 = 0\\n31.5 - 31.5 = 0\\n```\\n\\n### 2. 甲和乙留在第 0 组\\n\\n甲（`a`）和乙（`b`）同在第 0 组，中心为：\\n\\n```text\\n甲乙中心：横 5.25、竖 28\\n5.25 - 5.25 = 0\\n28 - 28 = 0\\n```\\n\\n### 3. 丁戊己庚第 1 组与 2 组时的中心差\\n\\n丁（`d`）、戊（`e`）、己（`f`）、庚（`g`）在 3 组时仍是第 1 组，中心仍是：\\n\\n```text\\n(横 12.125, 竖 28.15)\\n```\\n\\n与 2 组时的第 1 组中心逐项相减：\\n\\n```text\\n12.125 - 12.125 = 0\\n28.15 - 28.15 = 0\\n```\\n\\n丁的中心在两种组数下都是横 `12.125`、竖 `28.15`；戊、己、庚的组号在 2 组和 3 组时也都仍是 `1`。\\n\\n## 四、最终锁定的账目\\n\\n| 场景 | 组号序列（甲→庚 / `a`→`g`） | 关键中心 |\\n| --- | --- | --- |\\n| 省略组数 | `0、0、0、1、1、1、1` | 第 0 组 `(5.033333333333333, 29.166666666666668)`；第 1 组 `(12.125, 28.15)` |\\n| 显式 2 组 | `0、0、0、1、1、1、1` | 同省略组数；第 0 组与参考 token 的差值为 `-8.881784197001252e-16`、`3.552713678800501e-15` |\\n| 显式 3 组 | `0、0、2、1、1、1、1` | 第 0 组甲乙 `(5.25, 28)`；第 2 组丙 `(4.6, 31.5)`；第 1 组丁戊己庚 `(12.125, 28.15)` |\\n\\n复算命令：\\n\\n```sh\\nnpm install\\nnpm test\\nnpm run test:cue-group\\nnpm run cue-group-check\\nnpm run verify\\n```\\n\\n- `test/cue-group.test.js`：用 Node 内置 test runner 锁定三种调用的组号、全精度中心、浮点差值、名字顺序和原件不被改写。\\n- `scripts/check-cue-group-sheet.mjs`：重新调用 `index.js`，逐项核对 `test/fixtures/cue-group.json` 与本页/`answer.md` 的精确字符串，并写出 `cue-group-report.json`、`answer.json`。\\n\"",
+      "pass": true
+    },
+    {
+      "name": "灯位单.md 与 cue-group-sheet.md 内容一致",
+      "expected": "\"# 七盏灯分组记录 · cue-group-lab\\n\\n> 坐标口径：横为 `x`，竖为 `y`；GeoJSON `Point` 的 `coordinates` 写作 `[横, 竖]`。\\n> 本记录由仓库 `index.js` 的 `clustersKmeans` 实算锁定：未改算法，初始质心取输入前 `k` 盏灯，`skmeans` 返回的组号与质心原样记账。所有数值保留 JavaScript 双精度最短十进制表示，不做舍入。\\n\\n## 输入底稿\\n\\n七盏灯按甲到庚的顺序排列；`properties.name` 依次是 `a、b、c、d、e、f、g`。\\n\\n| 顺序 | 中文灯名 | name | 横 | 竖 |\\n| ---: | --- | --- | ---: | ---: |\\n| 0 | 甲 | `a` | `3.4` | `27.8` |\\n| 1 | 乙 | `b` | `7.1` | `28.2` |\\n| 2 | 丙 | `c` | `4.6` | `31.5` |\\n| 3 | 丁 | `d` | `12.8` | `26.4` |\\n| 4 | 戊 | `e` | `15.2` | `29.7` |\\n| 5 | 己 | `f` | `11.6` | `32.4` |\\n| 6 | 庚 | `g` | `8.9` | `24.1` |\\n\\n## 一、先记 2 组：组号序列与两个中心\\n\\n不写 `numberOfClusters` 时，默认组数为 `Math.round(Math.sqrt(7 / 2)) = 2`，与显式写成 `numberOfClusters: 2` 的结果相同。\\n\\n按甲、乙、丙、丁、戊、己、庚（即 `a、b、c、d、e、f、g`）的顺序，2 组组号分别落到：\\n\\n```text\\n0、0、0、1、1、1、1\\n```\\n\\n| 组号 | 灯 | name | 中心（横, 竖） |\\n| ---: | --- | --- | --- |\\n| 第 0 组 | 甲、乙、丙 | `a、b、c` | `(5.033333333333333, 29.166666666666668)` |\\n| 第 1 组 | 丁、戊、己、庚 | `d、e、f、g` | `(12.125, 28.15)` |\\n\\n第 0 组的浮点记账：\\n\\n- 实算中心横是 `5.033333333333333`；用题面的 `5.033333333333334` 作减数：\\n  `5.033333333333333 - 5.033333333333334 = -8.881784197001252e-16`。\\n- 实算中心竖是 `29.166666666666668`；用题面的 `29.166666666666666` 作减数：\\n  `29.166666666666668 - 29.166666666666666 = 3.552713678800501e-15`。\\n- 甲灯与乙灯读到的第 0 组中心完全相同：中心横差 `0`，中心竖差 `0`；丙灯读到的也是这一对横竖中心。\\n\\n第 1 组的记账：\\n\\n- 中心横 `12.125` 减 `12.125` 得 `0`；中心竖 `28.15` 减 `28.15` 得 `0`。\\n- 庚灯与丁灯读到的第 1 组中心完全相同：中心横差 `0`，中心竖差 `0`；戊、己也留在同一组。\\n\\n写成 2 组时，甲的组号仍是 `0`，甲的中心横仍是 `5.033333333333333`；省略组数时同一笔结果不变。\\n\\n## 二、原件没有组号这一笔\\n\\n默认 `mutate` 不是 `true`，`clustersKmeans` 会先克隆输入集合，再把 `cluster` 和 `centroid` 写到副本上。\\n\\n因此原件第一盏仍是甲灯：\\n\\n```text\\n甲 / a：横 3.4、竖 27.8\\n```\\n\\n原件这盏灯的 `properties` 上读不到 `cluster`，也没有 `centroid`；坐标仍是 `[3.4, 27.8]`。调用之后返回副本里的甲灯才被记为第 `0` 组，并带上第 0 组中心 `[5.033333333333333, 29.166666666666668]`。七个名字 `a、b、c、d、e、f、g` 全部保留，顺序不变。\\n\\n## 三、再记 3 组：丙的组号、甲乙的中心、丁组的中心差\\n\\n3 组时，按甲到庚的顺序，组号分别落到：\\n\\n```text\\n0、0、2、1、1、1、1\\n```\\n\\n### 1. 丙单独成第 2 组\\n\\n丙（`c`）在 3 组时离开原来的第 0 组，组号记成 `2`。它单独成组后的中心回到自身坐标：\\n\\n```text\\n丙 / c：组号 2，中心（横 4.6, 竖 31.5）\\n4.6 - 4.6 = 0\\n31.5 - 31.5 = 0\\n```\\n\\n### 2. 甲和乙留在第 0 组\\n\\n甲（`a`）和乙（`b`）同在第 0 组，中心为：\\n\\n```text\\n甲乙中心：横 5.25、竖 28\\n5.25 - 5.25 = 0\\n28 - 28 = 0\\n```\\n\\n### 3. 丁戊己庚第 1 组与 2 组时的中心差\\n\\n丁（`d`）、戊（`e`）、己（`f`）、庚（`g`）在 3 组时仍是第 1 组，中心仍是：\\n\\n```text\\n(横 12.125, 竖 28.15)\\n```\\n\\n与 2 组时的第 1 组中心逐项相减：\\n\\n```text\\n12.125 - 12.125 = 0\\n28.15 - 28.15 = 0\\n```\\n\\n丁的中心在两种组数下都是横 `12.125`、竖 `28.15`；戊、己、庚的组号在 2 组和 3 组时也都仍是 `1`。\\n\\n## 四、最终锁定的账目\\n\\n| 场景 | 组号序列（甲→庚 / `a`→`g`） | 关键中心 |\\n| --- | --- | --- |\\n| 省略组数 | `0、0、0、1、1、1、1` | 第 0 组 `(5.033333333333333, 29.166666666666668)`；第 1 组 `(12.125, 28.15)` |\\n| 显式 2 组 | `0、0、0、1、1、1、1` | 同省略组数；第 0 组与参考 token 的差值为 `-8.881784197001252e-16`、`3.552713678800501e-15` |\\n| 显式 3 组 | `0、0、2、1、1、1、1` | 第 0 组甲乙 `(5.25, 28)`；第 2 组丙 `(4.6, 31.5)`；第 1 组丁戊己庚 `(12.125, 28.15)` |\\n\\n复算命令：\\n\\n```sh\\nnpm install\\nnpm test\\nnpm run test:cue-group\\nnpm run cue-group-check\\nnpm run verify\\n```\\n\\n- `test/cue-group.test.js`：用 Node 内置 test runner 锁定三种调用的组号、全精度中心、浮点差值、名字顺序和原件不被改写。\\n- `scripts/check-cue-group-sheet.mjs`：重新调用 `index.js`，逐项核对 `test/fixtures/cue-group.json` 与本页/`answer.md` 的精确字符串，并写出 `cue-group-report.json`、`answer.json`。\\n\"",
+      "actual": "\"# 七盏灯分组记录 · cue-group-lab\\n\\n> 坐标口径：横为 `x`，竖为 `y`；GeoJSON `Point` 的 `coordinates` 写作 `[横, 竖]`。\\n> 本记录由仓库 `index.js` 的 `clustersKmeans` 实算锁定：未改算法，初始质心取输入前 `k` 盏灯，`skmeans` 返回的组号与质心原样记账。所有数值保留 JavaScript 双精度最短十进制表示，不做舍入。\\n\\n## 输入底稿\\n\\n七盏灯按甲到庚的顺序排列；`properties.name` 依次是 `a、b、c、d、e、f、g`。\\n\\n| 顺序 | 中文灯名 | name | 横 | 竖 |\\n| ---: | --- | --- | ---: | ---: |\\n| 0 | 甲 | `a` | `3.4` | `27.8` |\\n| 1 | 乙 | `b` | `7.1` | `28.2` |\\n| 2 | 丙 | `c` | `4.6` | `31.5` |\\n| 3 | 丁 | `d` | `12.8` | `26.4` |\\n| 4 | 戊 | `e` | `15.2` | `29.7` |\\n| 5 | 己 | `f` | `11.6` | `32.4` |\\n| 6 | 庚 | `g` | `8.9` | `24.1` |\\n\\n## 一、先记 2 组：组号序列与两个中心\\n\\n不写 `numberOfClusters` 时，默认组数为 `Math.round(Math.sqrt(7 / 2)) = 2`，与显式写成 `numberOfClusters: 2` 的结果相同。\\n\\n按甲、乙、丙、丁、戊、己、庚（即 `a、b、c、d、e、f、g`）的顺序，2 组组号分别落到：\\n\\n```text\\n0、0、0、1、1、1、1\\n```\\n\\n| 组号 | 灯 | name | 中心（横, 竖） |\\n| ---: | --- | --- | --- |\\n| 第 0 组 | 甲、乙、丙 | `a、b、c` | `(5.033333333333333, 29.166666666666668)` |\\n| 第 1 组 | 丁、戊、己、庚 | `d、e、f、g` | `(12.125, 28.15)` |\\n\\n第 0 组的浮点记账：\\n\\n- 实算中心横是 `5.033333333333333`；用题面的 `5.033333333333334` 作减数：\\n  `5.033333333333333 - 5.033333333333334 = -8.881784197001252e-16`。\\n- 实算中心竖是 `29.166666666666668`；用题面的 `29.166666666666666` 作减数：\\n  `29.166666666666668 - 29.166666666666666 = 3.552713678800501e-15`。\\n- 甲灯与乙灯读到的第 0 组中心完全相同：中心横差 `0`，中心竖差 `0`；丙灯读到的也是这一对横竖中心。\\n\\n第 1 组的记账：\\n\\n- 中心横 `12.125` 减 `12.125` 得 `0`；中心竖 `28.15` 减 `28.15` 得 `0`。\\n- 庚灯与丁灯读到的第 1 组中心完全相同：中心横差 `0`，中心竖差 `0`；戊、己也留在同一组。\\n\\n写成 2 组时，甲的组号仍是 `0`，甲的中心横仍是 `5.033333333333333`；省略组数时同一笔结果不变。\\n\\n## 二、原件没有组号这一笔\\n\\n默认 `mutate` 不是 `true`，`clustersKmeans` 会先克隆输入集合，再把 `cluster` 和 `centroid` 写到副本上。\\n\\n因此原件第一盏仍是甲灯：\\n\\n```text\\n甲 / a：横 3.4、竖 27.8\\n```\\n\\n原件这盏灯的 `properties` 上读不到 `cluster`，也没有 `centroid`；坐标仍是 `[3.4, 27.8]`。调用之后返回副本里的甲灯才被记为第 `0` 组，并带上第 0 组中心 `[5.033333333333333, 29.166666666666668]`。七个名字 `a、b、c、d、e、f、g` 全部保留，顺序不变。\\n\\n## 三、再记 3 组：丙的组号、甲乙的中心、丁组的中心差\\n\\n3 组时，按甲到庚的顺序，组号分别落到：\\n\\n```text\\n0、0、2、1、1、1、1\\n```\\n\\n### 1. 丙单独成第 2 组\\n\\n丙（`c`）在 3 组时离开原来的第 0 组，组号记成 `2`。它单独成组后的中心回到自身坐标：\\n\\n```text\\n丙 / c：组号 2，中心（横 4.6, 竖 31.5）\\n4.6 - 4.6 = 0\\n31.5 - 31.5 = 0\\n```\\n\\n### 2. 甲和乙留在第 0 组\\n\\n甲（`a`）和乙（`b`）同在第 0 组，中心为：\\n\\n```text\\n甲乙中心：横 5.25、竖 28\\n5.25 - 5.25 = 0\\n28 - 28 = 0\\n```\\n\\n### 3. 丁戊己庚第 1 组与 2 组时的中心差\\n\\n丁（`d`）、戊（`e`）、己（`f`）、庚（`g`）在 3 组时仍是第 1 组，中心仍是：\\n\\n```text\\n(横 12.125, 竖 28.15)\\n```\\n\\n与 2 组时的第 1 组中心逐项相减：\\n\\n```text\\n12.125 - 12.125 = 0\\n28.15 - 28.15 = 0\\n```\\n\\n丁的中心在两种组数下都是横 `12.125`、竖 `28.15`；戊、己、庚的组号在 2 组和 3 组时也都仍是 `1`。\\n\\n## 四、最终锁定的账目\\n\\n| 场景 | 组号序列（甲→庚 / `a`→`g`） | 关键中心 |\\n| --- | --- | --- |\\n| 省略组数 | `0、0、0、1、1、1、1` | 第 0 组 `(5.033333333333333, 29.166666666666668)`；第 1 组 `(12.125, 28.15)` |\\n| 显式 2 组 | `0、0、0、1、1、1、1` | 同省略组数；第 0 组与参考 token 的差值为 `-8.881784197001252e-16`、`3.552713678800501e-15` |\\n| 显式 3 组 | `0、0、2、1、1、1、1` | 第 0 组甲乙 `(5.25, 28)`；第 2 组丙 `(4.6, 31.5)`；第 1 组丁戊己庚 `(12.125, 28.15)` |\\n\\n复算命令：\\n\\n```sh\\nnpm install\\nnpm test\\nnpm run test:cue-group\\nnpm run cue-group-check\\nnpm run verify\\n```\\n\\n- `test/cue-group.test.js`：用 Node 内置 test runner 锁定三种调用的组号、全精度中心、浮点差值、名字顺序和原件不被改写。\\n- `scripts/check-cue-group-sheet.mjs`：重新调用 `index.js`，逐项核对 `test/fixtures/cue-group.json` 与本页/`answer.md` 的精确字符串，并写出 `cue-group-report.json`、`answer.json`。\\n\"",
+      "pass": true
+    }
+  ],
+  "results": {
+    "omittedClusterCount": [
+      {
+        "order": 0,
+        "name": "a",
+        "label": "甲",
+        "coordinates": [
+          3.4,
+          27.8
+        ],
+        "cluster": 0,
+        "centroid": [
+          5.033333333333333,
+          29.166666666666668
+        ]
+      },
+      {
+        "order": 1,
+        "name": "b",
+        "label": "乙",
+        "coordinates": [
+          7.1,
+          28.2
+        ],
+        "cluster": 0,
+        "centroid": [
+          5.033333333333333,
+          29.166666666666668
+        ]
+      },
+      {
+        "order": 2,
+        "name": "c",
+        "label": "丙",
+        "coordinates": [
+          4.6,
+          31.5
+        ],
+        "cluster": 0,
+        "centroid": [
+          5.033333333333333,
+          29.166666666666668
+        ]
+      },
+      {
+        "order": 3,
+        "name": "d",
+        "label": "丁",
+        "coordinates": [
+          12.8,
+          26.4
+        ],
+        "cluster": 1,
+        "centroid": [
+          12.125,
+          28.15
+        ]
+      },
+      {
+        "order": 4,
+        "name": "e",
+        "label": "戊",
+        "coordinates": [
+          15.2,
+          29.7
+        ],
+        "cluster": 1,
+        "centroid": [
+          12.125,
+          28.15
+        ]
+      },
+      {
+        "order": 5,
+        "name": "f",
+        "label": "己",
+        "coordinates": [
+          11.6,
+          32.4
+        ],
+        "cluster": 1,
+        "centroid": [
+          12.125,
+          28.15
+        ]
+      },
+      {
+        "order": 6,
+        "name": "g",
+        "label": "庚",
+        "coordinates": [
+          8.9,
+          24.1
+        ],
+        "cluster": 1,
+        "centroid": [
+          12.125,
+          28.15
+        ]
+      }
+    ],
+    "twoClusters": [
+      {
+        "order": 0,
+        "name": "a",
+        "label": "甲",
+        "coordinates": [
+          3.4,
+          27.8
+        ],
+        "cluster": 0,
+        "centroid": [
+          5.033333333333333,
+          29.166666666666668
+        ]
+      },
+      {
+        "order": 1,
+        "name": "b",
+        "label": "乙",
+        "coordinates": [
+          7.1,
+          28.2
+        ],
+        "cluster": 0,
+        "centroid": [
+          5.033333333333333,
+          29.166666666666668
+        ]
+      },
+      {
+        "order": 2,
+        "name": "c",
+        "label": "丙",
+        "coordinates": [
+          4.6,
+          31.5
+        ],
+        "cluster": 0,
+        "centroid": [
+          5.033333333333333,
+          29.166666666666668
+        ]
+      },
+      {
+        "order": 3,
+        "name": "d",
+        "label": "丁",
+        "coordinates": [
+          12.8,
+          26.4
+        ],
+        "cluster": 1,
+        "centroid": [
+          12.125,
+          28.15
+        ]
+      },
+      {
+        "order": 4,
+        "name": "e",
+        "label": "戊",
+        "coordinates": [
+          15.2,
+          29.7
+        ],
+        "cluster": 1,
+        "centroid": [
+          12.125,
+          28.15
+        ]
+      },
+      {
+        "order": 5,
+        "name": "f",
+        "label": "己",
+        "coordinates": [
+          11.6,
+          32.4
+        ],
+        "cluster": 1,
+        "centroid": [
+          12.125,
+          28.15
+        ]
+      },
+      {
+        "order": 6,
+        "name": "g",
+        "label": "庚",
+        "coordinates": [
+          8.9,
+          24.1
+        ],
+        "cluster": 1,
+        "centroid": [
+          12.125,
+          28.15
+        ]
+      }
+    ],
+    "threeClusters": [
+      {
+        "order": 0,
+        "name": "a",
+        "label": "甲",
+        "coordinates": [
+          3.4,
+          27.8
+        ],
+        "cluster": 0,
+        "centroid": [
+          5.25,
+          28
+        ]
+      },
+      {
+        "order": 1,
+        "name": "b",
+        "label": "乙",
+        "coordinates": [
+          7.1,
+          28.2
+        ],
+        "cluster": 0,
+        "centroid": [
+          5.25,
+          28
+        ]
+      },
+      {
+        "order": 2,
+        "name": "c",
+        "label": "丙",
+        "coordinates": [
+          4.6,
+          31.5
+        ],
+        "cluster": 2,
+        "centroid": [
+          4.6,
+          31.5
+        ]
+      },
+      {
+        "order": 3,
+        "name": "d",
+        "label": "丁",
+        "coordinates": [
+          12.8,
+          26.4
+        ],
+        "cluster": 1,
+        "centroid": [
+          12.125,
+          28.15
+        ]
+      },
+      {
+        "order": 4,
+        "name": "e",
+        "label": "戊",
+        "coordinates": [
+          15.2,
+          29.7
+        ],
+        "cluster": 1,
+        "centroid": [
+          12.125,
+          28.15
+        ]
+      },
+      {
+        "order": 5,
+        "name": "f",
+        "label": "己",
+        "coordinates": [
+          11.6,
+          32.4
+        ],
+        "cluster": 1,
+        "centroid": [
+          12.125,
+          28.15
+        ]
+      },
+      {
+        "order": 6,
+        "name": "g",
+        "label": "庚",
+        "coordinates": [
+          8.9,
+          24.1
+        ],
+        "cluster": 1,
+        "centroid": [
+          12.125,
+          28.15
+        ]
+      }
+    ]
+  }
+}

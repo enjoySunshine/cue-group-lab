@@ -1,0 +1,303 @@
+{
+  "title": "cue-group-lab 七盏灯分组记账夹具",
+  "coordinateOrder": "横为 x，竖为 y；GeoJSON coordinates 写作 [横, 竖]",
+  "recordOrder": [
+    "2 组组号序列与两个中心",
+    "原件第一盏没有组号",
+    "3 组丙的组号与中心",
+    "3 组甲乙的中心",
+    "3 组丁组中心相对 2 组的差"
+  ],
+  "lamps": [
+    {
+      "name": "a",
+      "label": "甲",
+      "horizontal": 3.4,
+      "vertical": 27.8
+    },
+    {
+      "name": "b",
+      "label": "乙",
+      "horizontal": 7.1,
+      "vertical": 28.2
+    },
+    {
+      "name": "c",
+      "label": "丙",
+      "horizontal": 4.6,
+      "vertical": 31.5
+    },
+    {
+      "name": "d",
+      "label": "丁",
+      "horizontal": 12.8,
+      "vertical": 26.4
+    },
+    {
+      "name": "e",
+      "label": "戊",
+      "horizontal": 15.2,
+      "vertical": 29.7
+    },
+    {
+      "name": "f",
+      "label": "己",
+      "horizontal": 11.6,
+      "vertical": 32.4
+    },
+    {
+      "name": "g",
+      "label": "庚",
+      "horizontal": 8.9,
+      "vertical": 24.1
+    }
+  ],
+  "results": {
+    "omittedClusterCount": [
+      {
+        "name": "a",
+        "label": "甲",
+        "cluster": 0,
+        "centroid": [
+          5.033333333333333,
+          29.166666666666668
+        ]
+      },
+      {
+        "name": "b",
+        "label": "乙",
+        "cluster": 0,
+        "centroid": [
+          5.033333333333333,
+          29.166666666666668
+        ]
+      },
+      {
+        "name": "c",
+        "label": "丙",
+        "cluster": 0,
+        "centroid": [
+          5.033333333333333,
+          29.166666666666668
+        ]
+      },
+      {
+        "name": "d",
+        "label": "丁",
+        "cluster": 1,
+        "centroid": [
+          12.125,
+          28.15
+        ]
+      },
+      {
+        "name": "e",
+        "label": "戊",
+        "cluster": 1,
+        "centroid": [
+          12.125,
+          28.15
+        ]
+      },
+      {
+        "name": "f",
+        "label": "己",
+        "cluster": 1,
+        "centroid": [
+          12.125,
+          28.15
+        ]
+      },
+      {
+        "name": "g",
+        "label": "庚",
+        "cluster": 1,
+        "centroid": [
+          12.125,
+          28.15
+        ]
+      }
+    ],
+    "twoClusters": [
+      {
+        "name": "a",
+        "label": "甲",
+        "cluster": 0,
+        "centroid": [
+          5.033333333333333,
+          29.166666666666668
+        ]
+      },
+      {
+        "name": "b",
+        "label": "乙",
+        "cluster": 0,
+        "centroid": [
+          5.033333333333333,
+          29.166666666666668
+        ]
+      },
+      {
+        "name": "c",
+        "label": "丙",
+        "cluster": 0,
+        "centroid": [
+          5.033333333333333,
+          29.166666666666668
+        ]
+      },
+      {
+        "name": "d",
+        "label": "丁",
+        "cluster": 1,
+        "centroid": [
+          12.125,
+          28.15
+        ]
+      },
+      {
+        "name": "e",
+        "label": "戊",
+        "cluster": 1,
+        "centroid": [
+          12.125,
+          28.15
+        ]
+      },
+      {
+        "name": "f",
+        "label": "己",
+        "cluster": 1,
+        "centroid": [
+          12.125,
+          28.15
+        ]
+      },
+      {
+        "name": "g",
+        "label": "庚",
+        "cluster": 1,
+        "centroid": [
+          12.125,
+          28.15
+        ]
+      }
+    ],
+    "threeClusters": [
+      {
+        "name": "a",
+        "label": "甲",
+        "cluster": 0,
+        "centroid": [
+          5.25,
+          28
+        ]
+      },
+      {
+        "name": "b",
+        "label": "乙",
+        "cluster": 0,
+        "centroid": [
+          5.25,
+          28
+        ]
+      },
+      {
+        "name": "c",
+        "label": "丙",
+        "cluster": 2,
+        "centroid": [
+          4.6,
+          31.5
+        ]
+      },
+      {
+        "name": "d",
+        "label": "丁",
+        "cluster": 1,
+        "centroid": [
+          12.125,
+          28.15
+        ]
+      },
+      {
+        "name": "e",
+        "label": "戊",
+        "cluster": 1,
+        "centroid": [
+          12.125,
+          28.15
+        ]
+      },
+      {
+        "name": "f",
+        "label": "己",
+        "cluster": 1,
+        "centroid": [
+          12.125,
+          28.15
+        ]
+      },
+      {
+        "name": "g",
+        "label": "庚",
+        "cluster": 1,
+        "centroid": [
+          12.125,
+          28.15
+        ]
+      }
+    ]
+  },
+  "ledger": {
+    "twoClusterGroupZero": {
+      "observedHorizontalString": "5.033333333333333",
+      "referenceHorizontal": 5.033333333333334,
+      "horizontalDifference": -8.881784197001252e-16,
+      "observedVerticalString": "29.166666666666668",
+      "referenceVertical": 29.166666666666664,
+      "verticalDifference": 3.552713678800501e-15
+    },
+    "twoClusterGroupOne": {
+      "horizontal": 12.125,
+      "vertical": 28.15,
+      "horizontalDifference": 0,
+      "verticalDifference": 0
+    },
+    "twoClusterPairCentroidDifferences": {
+      "jiaYiHorizontal": 0,
+      "jiaYiVertical": 0,
+      "dingGengHorizontal": 0,
+      "dingGengVertical": 0
+    },
+    "threeClusterBing": {
+      "group": 2,
+      "horizontal": 4.6,
+      "vertical": 31.5,
+      "horizontalDifference": 0,
+      "verticalDifference": 0
+    },
+    "threeClusterJiaYi": {
+      "group": 0,
+      "horizontal": 5.25,
+      "vertical": 28,
+      "horizontalDifference": 0,
+      "verticalDifference": 0
+    },
+    "threeClusterDingGroupComparedWithTwo": {
+      "horizontalDifference": 0,
+      "verticalDifference": 0
+    },
+    "originalFirstLamp": {
+      "name": "a",
+      "label": "甲",
+      "horizontal": 3.4,
+      "vertical": 27.8,
+      "clusterProperty": null
+    }
+  },
+  "verification": {
+    "passes": 207,
+    "failures": 0
+  }
+}

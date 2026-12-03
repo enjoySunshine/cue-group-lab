@@ -4,7 +4,12 @@
   "description": "Cue group layout",
   "license": "MIT",
   "main": "index.js",
-  "scripts": {"test": "node --test"},
+  "scripts": {
+    "test": "node --test",
+    "test:cue-group": "node --test test/cue-group.test.js",
+    "cue-group-check": "node scripts/check-cue-group-sheet.mjs",
+    "verify": "npm test && npm run cue-group-check"
+  },
   "dependencies": {
     "@turf/clone": "7.5.1",
     "@turf/helpers": "7.5.1",
